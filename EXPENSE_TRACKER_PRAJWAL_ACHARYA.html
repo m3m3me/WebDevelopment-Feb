@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f0f4f8;
+            color: #1e293b;
+            line-height: 1.5;
+        }
+
+        .header {
+            background: white;
+            padding: 1.25rem 2rem;
+            margin-bottom: 0;
+            border-bottom: 1px solid #dfdcf1;
+        }
+
+        .header h1 {
+            font-size: 1.35rem;
+            font-weight: 700;
+        }
+
+        .header h3 {
+            font-weight: 400;
+            color: #64748b;
+            
+        }
+
+        .main-content {
+            padding: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .dashboard-card {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 1.5rem;
+            flex: 1;
+            border: 1px solid #e8edf2;
+        }
+
+        .amount {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-top: 0.5rem;
+        }
+
+        .lower-section {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 16px;
+            padding: 1.5rem;
+            border: 1px solid #e8edf2;
+            flex: 1;
+        }
+
+        .section-title {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+        }
+
+        .category-list {
+            list-style: none;
+        }
+
+        .category-list li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #f1f5f9;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .category-list li:last-child {
+            border-bottom: none;
+        }
+
+        .transaction-list {
+            list-style: none;
+        }
+
+        .transaction-list li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.85rem 1rem;
+            margin-bottom: 0.6rem;
+            background: #f8fafc;
+            border: 1px solid #e8edf2;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .transaction-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .transaction-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .transaction-date {
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>My Expense Tracker.</h1>
+        <h3>Track your monthly spending.</h3>
+    </div>
+
+    <div class="main-content">
+
+        <div class="dashboard-card">
+            <div class="card">
+                <div><strong>Total Spent</strong></div>
+                <div class="amount">&#8377; 2,845.00</div>
+            </div>
+            <div class="card">
+                <div><strong>Highest Category</strong></div>
+                <div class="amount">&#8377; 1,835.00</div>
+            </div>
+            <div class="card">
+                <div><strong>Current Month</strong></div>
+                <div class="amount">&#8377; 1,355.00</div>
+            </div>
+        </div>
+
+        <div class="lower-section">
+
+            <div class="section-card">
+                <div class="section-title">Expense Categories</div>
+                <ul class="category-list">
+                    <li><span>Food</span><span>520.00</span></li>
+                    <li><span>Transport</span><span>310.00</span></li>
+                    <li><span>Shopping</span><span>740.00</span></li>
+                    <li><span>Entertainment</span><span>325.00</span></li>
+                </ul>
+            </div>
+
+            <div class="section-card">
+                <div class="section-title">Recent Transactions</div>
+                <ul class="transaction-list">
+                    <li>
+                        <div class="transaction-info">
+                            <span>Grocery Store</span>
+                            <span class="transaction-date">Jan 16, 2025</span>
+                        </div>
+                        <span>-$84.50</span>
+                    </li>
+                    <li>
+                        <div class="transaction-info">
+                            <span>Bus Pass</span>
+                            <span class="transaction-date">Jan 15, 2025</span>
+                        </div>
+                        <span>-$42.00</span>
+                    </li>
+                    <li>
+                        <div class="transaction-info">
+                            <span>Clothing Shop</span>
+                            <span class="transaction-date">Jan 14, 2025</span>
+                        </div>
+                        <span>-$159.00</span>
+                    </li>
+                    <li>
+                        <div class="transaction-info">
+                            <span>Café Latte</span>
+                            <span class="transaction-date">Jan 13, 2025</span>
+                        </div>
+                        <span>-$12.75</span>
+                    </li>
+                    <li>
+                        <div class="transaction-info">
+                            <span>Cinema Tickets</span>
+                            <span class="transaction-date">Jan 12, 2025</span>
+                        </div>
+                        <span>-$32.00</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
